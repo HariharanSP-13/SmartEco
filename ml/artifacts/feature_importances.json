@@ -1,0 +1,44 @@
+{
+  "energy": [
+    {
+      "factor": "occupancy",
+      "impact_pct": 94.0
+    },
+    {
+      "factor": "hour",
+      "impact_pct": 4.2
+    },
+    {
+      "factor": "day_of_week",
+      "impact_pct": 1.7
+    }
+  ],
+  "water": [
+    {
+      "factor": "occupancy",
+      "impact_pct": 55.1
+    },
+    {
+      "factor": "hour",
+      "impact_pct": 36.1
+    },
+    {
+      "factor": "day_of_week",
+      "impact_pct": 8.8
+    }
+  ],
+  "waste": [
+    {
+      "factor": "occupancy",
+      "impact_pct": 54.3
+    },
+    {
+      "factor": "hour",
+      "impact_pct": 37.5
+    },
+    {
+      "factor": "day_of_week",
+      "impact_pct": 8.1
+    }
+  ]
+}

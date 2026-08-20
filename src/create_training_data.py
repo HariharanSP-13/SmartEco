@@ -14,7 +14,7 @@ def create_synthetic_dataset():
     """
     
     # Create date range: 90 days of hourly data
-    dates = pd.date_range(start='2024-01-01', periods=90*24, freq='H')
+    dates = pd.date_range(start='2024-01-01', periods=90*24, freq='h')
     
     data = []
     

@@ -14,7 +14,7 @@ def main():
     
     # Step 1: Install requirements
     print("\n[STEP 1] Installing requirements...")
-    os.system(f'{sys.executable} -m pip install -r requirements.txt')
+    os.system(f'"{sys.executable}" -m pip install -r requirements.txt')
     
     # Step 2: Create data
     print("\n[STEP 2] Creating training data...")

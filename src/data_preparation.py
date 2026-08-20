@@ -10,7 +10,7 @@ def create_sustainability_data():
     """Create 90 days of hourly sustainability data"""
     print("📊 Creating sustainability dataset...")
     
-    dates = pd.date_range(start='2024-01-01', periods=90*24, freq='H')
+    dates = pd.date_range(start='2024-01-01', periods=90*24, freq='h')
     data = []
     
     for i, dt in enumerate(dates):
